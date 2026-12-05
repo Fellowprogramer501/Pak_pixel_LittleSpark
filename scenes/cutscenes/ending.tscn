@@ -1,0 +1,35 @@
+[gd_scene load_steps=2 format=3 uid="uid://ciwp765m3km7n"]
+
+[ext_resource type="Script" path="res://scripts/systems/ending.gd" id="1_ending"]
+
+[node name="Ending" type="Control"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ending")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.05, 0.12, 1)
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="Label" parent="Center"]
+horizontal_alignment = 1
+modulate = Color(1, 1, 1, 0)
+theme_override_font_sizes/font_size = 12
+theme_override_colors/font_color = Color(0.98, 0.94, 0.84, 1.0)

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dw22qi4hn2ime"]
+
+[ext_resource type="Script" uid="uid://bxe85jroaljwq" path="res://scripts/player/interactable.gd" id="1_intera"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2"]
+resource_local_to_scene = true
+radius = 14.0
+
+[node name="Interactable" type="Area2D" unique_id=2104468849]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("1_intera")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1740301523]
+shape = SubResource("CircleShape2D_2")
+
+[node name="PromptLabel" type="Label" parent="." unique_id=723188506]
+visible = false
+z_index = 4000
+z_as_relative = false
+custom_minimum_size = Vector2(90, 0)
+offset_right = 90.0
+offset_bottom = 23.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.31, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 8
+text = "E  Interact"
+horizontal_alignment = 1
