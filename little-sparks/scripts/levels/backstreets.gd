@@ -302,8 +302,7 @@ func _luna_around() -> void:
 	GameState.lock_input()
 	luna.stop_moving()
 	await Dialogue.say([
-		"Luna|...That's a van. I'm not crawling under a van.",
-		"Luna|I'll go around. There has to be a way - the lane must come out somewhere.",
+		
 	])
 	_set_item("luna", false)
 	_follow = false

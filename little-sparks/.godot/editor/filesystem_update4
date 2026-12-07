@@ -6,3 +6,4 @@ res://resources/characters/spirit_frames.tres
 res://resources/characters/luna_frames.tres
 res://resources/characters/bird_frames.tres
 res://scenes/main/main_menu.tscn
+res://scripts/levels/backstreets.gd
