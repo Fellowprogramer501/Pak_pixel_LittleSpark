@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b8ia7npvmwxww"]
+
+[ext_resource type="Script" uid="uid://bylnabden318u" path="res://scripts/ui/hud.gd" id="1_hud"]
+[ext_resource type="FontFile" uid="uid://hwlx4c85wmp2" path="res://assets/fonts/DeterminationSansWebRegular-369X.ttf" id="2_hqnrr"]
+
+[node name="HUD" type="CanvasLayer" unique_id=1075661991]
+layer = 30
+script = ExtResource("1_hud")
+
+[node name="Objective" type="Label" parent="." unique_id=1354209676]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -4.0
+offset_right = 8.0
+offset_bottom = -4.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.84, 1)
+theme_override_colors/font_outline_color = Color(0.17, 0.13, 0.31, 1)
+theme_override_constants/outline_size = 4
+theme_override_fonts/font = ExtResource("2_hqnrr")
+theme_override_font_sizes/font_size = 8
