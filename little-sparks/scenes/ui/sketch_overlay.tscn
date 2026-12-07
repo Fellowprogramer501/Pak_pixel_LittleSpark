@@ -1,0 +1,260 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/utilities/sketch_overlay.gd" id="1_sketch"]
+
+[node name="SketchOverlay" type="CanvasLayer"]
+layer = 50
+script = ExtResource("1_sketch")
+
+[node name="Dim" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.06, 0.05, 0.12, 0.94)
+
+[node name="PageFrame" type="ColorRect" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 88.0
+offset_top = 32.0
+offset_right = 296.0
+offset_bottom = 180.0
+color = Color(0.17, 0.13, 0.31, 1.0)
+
+[node name="Page" type="ColorRect" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 92.0
+offset_top = 36.0
+offset_right = 292.0
+offset_bottom = 176.0
+color = Color(0.99, 0.96, 0.88, 1.0)
+
+[node name="Drawing" type="Node2D" parent="."]
+position = Vector2(92, 36)
+
+[node name="Fills" type="Node2D" parent="Drawing"]
+modulate = Color(1, 1, 1, 0)
+
+[node name="Fill01" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.38, 0.78, 0.5, 0.75)
+polygon = PackedVector2Array(39.0, 98.0, 38.5595, 99.2361, 37.2812, 100.3511, 35.2901, 101.2361, 32.7812, 101.8042, 30.0, 102.0, 27.2188, 101.8042, 24.7099, 101.2361, 22.7188, 100.3511, 21.4405, 99.2361, 21.0, 98.0, 21.4405, 96.7639, 22.7188, 95.6489, 24.7099, 94.7639, 27.2188, 94.1958, 30.0, 94.0, 32.7812, 94.1958, 35.2901, 94.7639, 37.2812, 95.6489, 38.5595, 96.7639)
+
+[node name="Fill02" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.38, 0.78, 0.5, 0.75)
+polygon = PackedVector2Array(60.0, 90.0, 59.5595, 91.2361, 58.2812, 92.3511, 56.2901, 93.2361, 53.7812, 93.8042, 51.0, 94.0, 48.2188, 93.8042, 45.7099, 93.2361, 43.7188, 92.3511, 42.4405, 91.2361, 42.0, 90.0, 42.4405, 88.7639, 43.7188, 87.6489, 45.7099, 86.7639, 48.2188, 86.1958, 51.0, 86.0, 53.7812, 86.1958, 56.2901, 86.7639, 58.2812, 87.6489, 59.5595, 88.7639)
+
+[node name="Fill03" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.96, 0.67, 0.78, 0.75)
+polygon = PackedVector2Array(57.0, 56.0, 56.3068, 59.0372, 54.3644, 61.4728, 51.5576, 62.8245, 48.4424, 62.8245, 45.6356, 61.4728, 43.6932, 59.0372, 43.0, 56.0, 43.6932, 52.9628, 45.6356, 50.5272, 48.4424, 49.1755, 51.5576, 49.1755, 54.3644, 50.5272, 56.3068, 52.9628)
+
+[node name="Fill04" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.96, 0.67, 0.78, 0.75)
+polygon = PackedVector2Array(52.0, 64.6603, 51.3068, 67.6974, 49.3644, 70.1331, 46.5576, 71.4847, 43.4424, 71.4847, 40.6356, 70.1331, 38.6932, 67.6974, 38.0, 64.6603, 38.6932, 61.6231, 40.6356, 59.1874, 43.4424, 57.8358, 46.5576, 57.8358, 49.3644, 59.1874, 51.3068, 61.6231)
+
+[node name="Fill05" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.96, 0.67, 0.78, 0.75)
+polygon = PackedVector2Array(42.0, 64.6603, 41.3068, 67.6974, 39.3644, 70.1331, 36.5576, 71.4847, 33.4424, 71.4847, 30.6356, 70.1331, 28.6932, 67.6974, 28.0, 64.6603, 28.6932, 61.6231, 30.6356, 59.1874, 33.4424, 57.8358, 36.5576, 57.8358, 39.3644, 59.1874, 41.3068, 61.6231)
+
+[node name="Fill06" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.96, 0.67, 0.78, 0.75)
+polygon = PackedVector2Array(37.0, 56.0, 36.3068, 59.0372, 34.3644, 61.4728, 31.5576, 62.8245, 28.4424, 62.8245, 25.6356, 61.4728, 23.6932, 59.0372, 23.0, 56.0, 23.6932, 52.9628, 25.6356, 50.5272, 28.4424, 49.1755, 31.5576, 49.1755, 34.3644, 50.5272, 36.3068, 52.9628)
+
+[node name="Fill07" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.96, 0.67, 0.78, 0.75)
+polygon = PackedVector2Array(42.0, 47.3397, 41.3068, 50.3769, 39.3644, 52.8126, 36.5576, 54.1642, 33.4424, 54.1642, 30.6356, 52.8126, 28.6932, 50.3769, 28.0, 47.3397, 28.6932, 44.3026, 30.6356, 41.8669, 33.4424, 40.5153, 36.5576, 40.5153, 39.3644, 41.8669, 41.3068, 44.3026)
+
+[node name="Fill08" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.96, 0.67, 0.78, 0.75)
+polygon = PackedVector2Array(52.0, 47.3397, 51.3068, 50.3769, 49.3644, 52.8126, 46.5576, 54.1642, 43.4424, 54.1642, 40.6356, 52.8126, 38.6932, 50.3769, 38.0, 47.3397, 38.6932, 44.3026, 40.6356, 41.8669, 43.4424, 40.5153, 46.5576, 40.5153, 49.3644, 41.8669, 51.3068, 44.3026)
+
+[node name="Fill09" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(1.0, 0.87, 0.43, 0.75)
+polygon = PackedVector2Array(45.0, 56.0, 44.3301, 58.5, 42.5, 60.3301, 40.0, 61.0, 37.5, 60.3301, 35.6699, 58.5, 35.0, 56.0, 35.6699, 53.5, 37.5, 51.6699, 40.0, 51.0, 42.5, 51.6699, 44.3301, 53.5)
+
+[node name="Fill10" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.66, 0.45, 0.33, 0.75)
+polygon = PackedVector2Array(130.0, 52.0, 129.119, 55.7082, 126.5623, 59.0534, 122.5801, 61.7082, 117.5623, 63.4127, 112.0, 64.0, 106.4377, 63.4127, 101.4199, 61.7082, 97.4377, 59.0534, 94.881, 55.7082, 94.0, 52.0, 94.881, 48.2918, 97.4377, 44.9466, 101.4199, 42.2918, 106.4377, 40.5873, 112.0, 40.0, 117.5623, 40.5873, 122.5801, 42.2918, 126.5623, 44.9466, 129.119, 48.2918)
+
+[node name="Fill11" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.66, 0.45, 0.33, 0.75)
+polygon = PackedVector2Array(139.0, 41.0, 138.2078, 44.4711, 135.9879, 47.2547, 132.7802, 48.7994, 129.2198, 48.7994, 126.0121, 47.2547, 123.7922, 44.4711, 123.0, 41.0, 123.7922, 37.5289, 126.0121, 34.7453, 129.2198, 33.2006, 132.7802, 33.2006, 135.9879, 34.7453, 138.2078, 37.5289)
+
+[node name="Fill12" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.84, 0.55, 0.34, 0.75)
+polygon = PackedVector2Array(172.0, 112.0, 170.9232, 116.6353, 167.7984, 120.8168, 162.9313, 124.1353, 156.7984, 126.2658, 150.0, 127.0, 143.2016, 126.2658, 137.0687, 124.1353, 132.2016, 120.8168, 129.0768, 116.6353, 128.0, 112.0, 129.0768, 107.3647, 132.2016, 103.1832, 137.0687, 99.8647, 143.2016, 97.7342, 150.0, 97.0, 156.7984, 97.7342, 162.9313, 99.8647, 167.7984, 103.1832, 170.9232, 107.3647)
+
+[node name="Fill13" type="Polygon2D" parent="Drawing/Fills"]
+color = Color(0.84, 0.55, 0.34, 0.75)
+polygon = PackedVector2Array(139.0, 96.0, 138.1627, 100.2095, 135.7782, 103.7782, 132.2095, 106.1627, 128.0, 107.0, 123.7905, 106.1627, 120.2218, 103.7782, 117.8373, 100.2095, 117.0, 96.0, 117.8373, 91.7905, 120.2218, 88.2218, 123.7905, 85.8373, 128.0, 85.0, 132.2095, 85.8373, 135.7782, 88.2218, 138.1627, 91.7905)
+
+[node name="Strokes" type="Node2D" parent="Drawing"]
+
+[node name="Stroke01" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(10, 130, 190, 130)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke02" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(40, 130, 41, 100, 40, 68)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke03" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(39.0, 98.0, 38.5595, 99.2361, 37.2812, 100.3511, 35.2901, 101.2361, 32.7812, 101.8042, 30.0, 102.0, 27.2188, 101.8042, 24.7099, 101.2361, 22.7188, 100.3511, 21.4405, 99.2361, 21.0, 98.0, 21.4405, 96.7639, 22.7188, 95.6489, 24.7099, 94.7639, 27.2188, 94.1958, 30.0, 94.0, 32.7812, 94.1958, 35.2901, 94.7639, 37.2812, 95.6489, 38.5595, 96.7639, 39.0, 98.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke04" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(60.0, 90.0, 59.5595, 91.2361, 58.2812, 92.3511, 56.2901, 93.2361, 53.7812, 93.8042, 51.0, 94.0, 48.2188, 93.8042, 45.7099, 93.2361, 43.7188, 92.3511, 42.4405, 91.2361, 42.0, 90.0, 42.4405, 88.7639, 43.7188, 87.6489, 45.7099, 86.7639, 48.2188, 86.1958, 51.0, 86.0, 53.7812, 86.1958, 56.2901, 86.7639, 58.2812, 87.6489, 59.5595, 88.7639, 60.0, 90.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke05" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(57.0, 56.0, 56.3068, 59.0372, 54.3644, 61.4728, 51.5576, 62.8245, 48.4424, 62.8245, 45.6356, 61.4728, 43.6932, 59.0372, 43.0, 56.0, 43.6932, 52.9628, 45.6356, 50.5272, 48.4424, 49.1755, 51.5576, 49.1755, 54.3644, 50.5272, 56.3068, 52.9628, 57.0, 56.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke06" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(52.0, 64.6603, 51.3068, 67.6974, 49.3644, 70.1331, 46.5576, 71.4847, 43.4424, 71.4847, 40.6356, 70.1331, 38.6932, 67.6974, 38.0, 64.6603, 38.6932, 61.6231, 40.6356, 59.1874, 43.4424, 57.8358, 46.5576, 57.8358, 49.3644, 59.1874, 51.3068, 61.6231, 52.0, 64.6603)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke07" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(42.0, 64.6603, 41.3068, 67.6974, 39.3644, 70.1331, 36.5576, 71.4847, 33.4424, 71.4847, 30.6356, 70.1331, 28.6932, 67.6974, 28.0, 64.6603, 28.6932, 61.6231, 30.6356, 59.1874, 33.4424, 57.8358, 36.5576, 57.8358, 39.3644, 59.1874, 41.3068, 61.6231, 42.0, 64.6603)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke08" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(37.0, 56.0, 36.3068, 59.0372, 34.3644, 61.4728, 31.5576, 62.8245, 28.4424, 62.8245, 25.6356, 61.4728, 23.6932, 59.0372, 23.0, 56.0, 23.6932, 52.9628, 25.6356, 50.5272, 28.4424, 49.1755, 31.5576, 49.1755, 34.3644, 50.5272, 36.3068, 52.9628, 37.0, 56.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke09" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(42.0, 47.3397, 41.3068, 50.3769, 39.3644, 52.8126, 36.5576, 54.1642, 33.4424, 54.1642, 30.6356, 52.8126, 28.6932, 50.3769, 28.0, 47.3397, 28.6932, 44.3026, 30.6356, 41.8669, 33.4424, 40.5153, 36.5576, 40.5153, 39.3644, 41.8669, 41.3068, 44.3026, 42.0, 47.3397)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke10" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(52.0, 47.3397, 51.3068, 50.3769, 49.3644, 52.8126, 46.5576, 54.1642, 43.4424, 54.1642, 40.6356, 52.8126, 38.6932, 50.3769, 38.0, 47.3397, 38.6932, 44.3026, 40.6356, 41.8669, 43.4424, 40.5153, 46.5576, 40.5153, 49.3644, 41.8669, 51.3068, 44.3026, 52.0, 47.3397)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke11" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(45.0, 56.0, 44.3301, 58.5, 42.5, 60.3301, 40.0, 61.0, 37.5, 60.3301, 35.6699, 58.5, 35.0, 56.0, 35.6699, 53.5, 37.5, 51.6699, 40.0, 51.0, 42.5, 51.6699, 44.3301, 53.5, 45.0, 56.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke12" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(92, 74, 152, 72)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke13" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(130.0, 52.0, 129.119, 55.7082, 126.5623, 59.0534, 122.5801, 61.7082, 117.5623, 63.4127, 112.0, 64.0, 106.4377, 63.4127, 101.4199, 61.7082, 97.4377, 59.0534, 94.881, 55.7082, 94.0, 52.0, 94.881, 48.2918, 97.4377, 44.9466, 101.4199, 42.2918, 106.4377, 40.5873, 112.0, 40.0, 117.5623, 40.5873, 122.5801, 42.2918, 126.5623, 44.9466, 129.119, 48.2918, 130.0, 52.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke14" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(139.0, 41.0, 138.2078, 44.4711, 135.9879, 47.2547, 132.7802, 48.7994, 129.2198, 48.7994, 126.0121, 47.2547, 123.7922, 44.4711, 123.0, 41.0, 123.7922, 37.5289, 126.0121, 34.7453, 129.2198, 33.2006, 132.7802, 33.2006, 135.9879, 34.7453, 138.2078, 37.5289, 139.0, 41.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke15" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(138, 39, 147, 42, 138, 44)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke16" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(134.2, 39.0, 133.6, 40.0392, 132.4, 40.0392, 131.8, 39.0, 132.4, 37.9608, 133.6, 37.9608, 134.2, 39.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke17" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(95, 54, 82, 60, 96, 58)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke18" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(108, 63, 108, 73)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke19" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(116, 63, 116, 73)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke20" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(172.0, 112.0, 170.9232, 116.6353, 167.7984, 120.8168, 162.9313, 124.1353, 156.7984, 126.2658, 150.0, 127.0, 143.2016, 126.2658, 137.0687, 124.1353, 132.2016, 120.8168, 129.0768, 116.6353, 128.0, 112.0, 129.0768, 107.3647, 132.2016, 103.1832, 137.0687, 99.8647, 143.2016, 97.7342, 150.0, 97.0, 156.7984, 97.7342, 162.9313, 99.8647, 167.7984, 103.1832, 170.9232, 107.3647, 172.0, 112.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke21" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(139.0, 96.0, 138.1627, 100.2095, 135.7782, 103.7782, 132.2095, 106.1627, 128.0, 107.0, 123.7905, 106.1627, 120.2218, 103.7782, 117.8373, 100.2095, 117.0, 96.0, 117.8373, 91.7905, 120.2218, 88.2218, 123.7905, 85.8373, 128.0, 85.0, 132.2095, 85.8373, 135.7782, 88.2218, 138.1627, 91.7905, 139.0, 96.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke22" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(120, 88, 122, 78, 129, 86)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke23" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(129, 86, 136, 78, 138, 90)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke24" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(125.2, 96.0, 124.6, 97.0392, 123.4, 97.0392, 122.8, 96.0, 123.4, 94.9608, 124.6, 94.9608, 125.2, 96.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke25" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(133.2, 96.0, 132.6, 97.0392, 131.4, 97.0392, 130.8, 96.0, 131.4, 94.9608, 132.6, 94.9608, 133.2, 96.0)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Stroke26" type="Line2D" parent="Drawing/Strokes"]
+points = PackedVector2Array(171, 118, 182, 112, 185, 98, 179, 89)
+width = 1.5
+default_color = Color(0.28, 0.24, 0.42, 1.0)
+antialiased = true
+
+[node name="Hint" type="Label" parent="."]
+layout_mode = 3
+anchors_preset = 0
+offset_top = 199.0
+offset_right = 384.0
+offset_bottom = 210.0
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 8
+theme_override_colors/font_color = Color(0.6, 0.58, 0.78, 1.0)

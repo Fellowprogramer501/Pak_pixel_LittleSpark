@@ -1,0 +1,283 @@
+[gd_scene format=3 uid="uid://bf8tdl15sgb4x"]
+
+[ext_resource type="Script" uid="uid://bo8rf0pexul81" path="res://scripts/systems/main_menu.gd" id="1_main_m"]
+[ext_resource type="Texture2D" uid="uid://bfyd8odympj3u" path="res://assets/ui/ui_menu_bg.png" id="2_ui_men"]
+[ext_resource type="Material" path="res://resources/materials/mat_spirit.tres" id="3_mat_sp"]
+[ext_resource type="Texture2D" uid="uid://ccgusr1bxvlo2" path="res://assets/characters/char_spirit.png" id="4_char_s"]
+[ext_resource type="Texture2D" uid="uid://blsxb63q44wtx" path="res://assets/ui/ui_title.png" id="5_ui_tit"]
+[ext_resource type="Texture2D" uid="uid://dpcf0gpm6ibkj" path="res://assets/ui/ui_subtitle.png" id="6_ui_sub"]
+[ext_resource type="FontFile" uid="uid://hwlx4c85wmp2" path="res://assets/fonts/DeterminationSansWebRegular-369X.ttf" id="7_bxtry"]
+[ext_resource type="PackedScene" uid="uid://bepeykosfnugp" path="res://scenes/ui/settings_panel.tscn" id="7_settin"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8"]
+content_margin_left = 12.0
+content_margin_top = 10.0
+content_margin_right = 12.0
+content_margin_bottom = 10.0
+bg_color = Color(0.14, 0.05, 0.08, 0.92)
+corner_radius_top_left = 2
+corner_radius_top_right = 2
+corner_radius_bottom_right = 2
+corner_radius_bottom_left = 2
+
+[node name="MainMenu" type="Control" unique_id=360988016]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_main_m")
+
+[node name="Background" type="TextureRect" parent="." unique_id=1007672526]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_ui_men")
+expand_mode = 1
+
+[node name="Spark" type="Sprite2D" parent="." unique_id=102072887]
+material = ExtResource("3_mat_sp")
+position = Vector2(128, 100)
+texture = ExtResource("4_char_s")
+hframes = 2
+
+[node name="TitleBox" type="VBoxContainer" parent="." unique_id=1412880223]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -119.5
+offset_top = 20.0
+offset_right = 119.5
+offset_bottom = 71.0
+grow_horizontal = 2
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="Title" type="TextureRect" parent="TitleBox" unique_id=60788163]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+texture = ExtResource("5_ui_tit")
+stretch_mode = 2
+
+[node name="Subtitle" type="TextureRect" parent="TitleBox" unique_id=68047479]
+texture_filter = 1
+layout_mode = 2
+size_flags_horizontal = 4
+mouse_filter = 2
+texture = ExtResource("6_ui_sub")
+stretch_mode = 2
+
+[node name="VersionTag" type="Label" parent="." unique_id=1022439337]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -60.0
+offset_top = 6.0
+offset_right = -8.0
+offset_bottom = 14.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.96, 0.67, 0.78, 1)
+theme_override_font_sizes/font_size = 8
+text = "v0.6.0"
+horizontal_alignment = 2
+
+[node name="Menu" type="VBoxContainer" parent="." unique_id=1553271509]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -42.0
+offset_top = -97.0
+offset_right = 42.0
+offset_bottom = -14.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_constants/separation = 2
+
+[node name="NewGameButton" type="Button" parent="Menu" unique_id=336826711]
+custom_minimum_size = Vector2(84, 15)
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+theme_override_fonts/font = ExtResource("7_bxtry")
+text = "New Game"
+alignment = 0
+
+[node name="Icon" type="Control" parent="Menu/NewGameButton" unique_id=568213604]
+custom_minimum_size = Vector2(8, 8)
+anchors_preset = 0
+offset_left = 8.0
+offset_top = 3.5
+offset_right = 16.0
+offset_bottom = 11.5
+mouse_filter = 2
+
+[node name="Shape" type="Polygon2D" parent="Menu/NewGameButton/Icon" unique_id=401702148]
+color = Color(0.98, 0.91, 0.8, 1)
+polygon = PackedVector2Array(1, 0, 8, 4, 1, 8)
+
+[node name="ContinueButton" type="Button" parent="Menu" unique_id=393765121]
+custom_minimum_size = Vector2(84, 15)
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+theme_override_fonts/font = ExtResource("7_bxtry")
+text = "Continue"
+alignment = 0
+
+[node name="Icon" type="Control" parent="Menu/ContinueButton" unique_id=399838632]
+custom_minimum_size = Vector2(8, 8)
+anchors_preset = 0
+offset_left = 8.0
+offset_top = 3.5
+offset_right = 16.0
+offset_bottom = 11.5
+mouse_filter = 2
+
+[node name="ShapeA" type="Polygon2D" parent="Menu/ContinueButton/Icon" unique_id=817691858]
+color = Color(0.98, 0.91, 0.8, 1)
+polygon = PackedVector2Array(0, 1, 4, 4, 0, 7)
+
+[node name="ShapeB" type="Polygon2D" parent="Menu/ContinueButton/Icon" unique_id=525560108]
+color = Color(0.98, 0.91, 0.8, 1)
+polygon = PackedVector2Array(4, 1, 8, 4, 4, 7)
+
+[node name="SettingsButton" type="Button" parent="Menu" unique_id=31037065]
+custom_minimum_size = Vector2(84, 15)
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+theme_override_fonts/font = ExtResource("7_bxtry")
+text = "Settings"
+alignment = 0
+
+[node name="Icon" type="Control" parent="Menu/SettingsButton" unique_id=1409007144]
+custom_minimum_size = Vector2(8, 8)
+anchors_preset = 0
+offset_left = 8.0
+offset_top = 3.5
+offset_right = 16.0
+offset_bottom = 11.5
+mouse_filter = 2
+
+[node name="Shape" type="Line2D" parent="Menu/SettingsButton/Icon" unique_id=1879490133]
+points = PackedVector2Array(7, 4, 6.7716, 5.1481, 6.1213, 6.1213, 5.1481, 6.7716, 4, 7, 2.8519, 6.7716, 1.8787, 6.1213, 1.2284, 5.1481, 1, 4, 1.2284, 2.8519, 1.8787, 1.8787, 2.8519, 1.2284, 4, 1, 5.1481, 1.2284, 6.1213, 1.8787, 6.7716, 2.8519)
+closed = true
+width = 2.0
+default_color = Color(0.98, 0.91, 0.8, 1)
+antialiased = true
+
+[node name="CreditsButton" type="Button" parent="Menu" unique_id=343417594]
+custom_minimum_size = Vector2(84, 15)
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+theme_override_fonts/font = ExtResource("7_bxtry")
+text = "Credits"
+alignment = 0
+
+[node name="Icon" type="Control" parent="Menu/CreditsButton" unique_id=1392595021]
+custom_minimum_size = Vector2(8, 8)
+anchors_preset = 0
+offset_left = 8.0
+offset_top = 3.5
+offset_right = 16.0
+offset_bottom = 11.5
+mouse_filter = 2
+
+[node name="Shape" type="Line2D" parent="Menu/CreditsButton/Icon" unique_id=1467744988]
+points = PackedVector2Array(1, 1, 7, 1, 7, 7, 1, 7)
+closed = true
+width = 1.5
+default_color = Color(0.98, 0.91, 0.8, 1)
+antialiased = true
+
+[node name="QuitButton" type="Button" parent="Menu" unique_id=1717180473]
+custom_minimum_size = Vector2(84, 15)
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+theme_override_fonts/font = ExtResource("7_bxtry")
+text = "Quit"
+alignment = 0
+
+[node name="Icon" type="Control" parent="Menu/QuitButton" unique_id=465964968]
+custom_minimum_size = Vector2(8, 8)
+anchors_preset = 0
+offset_left = 8.0
+offset_top = 3.5
+offset_right = 16.0
+offset_bottom = 11.5
+mouse_filter = 2
+
+[node name="StrokeA" type="Line2D" parent="Menu/QuitButton/Icon" unique_id=1600508823]
+points = PackedVector2Array(1, 1, 7, 7)
+width = 1.5
+default_color = Color(0.98, 0.91, 0.8, 1)
+antialiased = true
+
+[node name="StrokeB" type="Line2D" parent="Menu/QuitButton/Icon" unique_id=1313223165]
+points = PackedVector2Array(7, 1, 1, 7)
+width = 1.5
+default_color = Color(0.98, 0.91, 0.8, 1)
+antialiased = true
+
+[node name="Overlay" type="CenterContainer" parent="." unique_id=1718178924]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="SettingsPanel" parent="Overlay" unique_id=1781175855 instance=ExtResource("7_settin")]
+visible = false
+layout_mode = 2
+
+[node name="CreditsPanel" type="PanelContainer" parent="Overlay" unique_id=1833165819]
+visible = false
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8")
+
+[node name="Content" type="VBoxContainer" parent="Overlay/CreditsPanel" unique_id=1189246938]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="Title" type="Label" parent="Overlay/CreditsPanel/Content" unique_id=1540665286]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.96, 0.67, 0.78, 1)
+theme_override_font_sizes/font_size = 14
+text = "Credits"
+
+[node name="Body" type="Label" parent="Overlay/CreditsPanel/Content" unique_id=1825753884]
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+text = "LITTLE SPARKS - a game about noticing.
+
+Built by Team Bombocat
+
+
+The world hasn't necessarily changed.
+Luna has simply started noticing it again."
+
+[node name="BackButton" type="Button" parent="Overlay/CreditsPanel/Content" unique_id=95028578]
+custom_minimum_size = Vector2(130, 20)
+layout_mode = 2
+theme_type_variation = &"FlatMenuButton"
+theme_override_font_sizes/font_size = 10
+text = "Back"
+alignment = 0
+
+[connection signal="pressed" from="Menu/NewGameButton" to="." method="_on_new"]
+[connection signal="pressed" from="Menu/ContinueButton" to="." method="_on_continue"]
+[connection signal="pressed" from="Menu/SettingsButton" to="." method="_on_settings_pressed"]
+[connection signal="pressed" from="Menu/CreditsButton" to="." method="_on_credits_pressed"]
+[connection signal="pressed" from="Menu/QuitButton" to="." method="_on_quit_pressed"]
+[connection signal="closed" from="Overlay/SettingsPanel" to="." method="_close_panels"]
+[connection signal="pressed" from="Overlay/CreditsPanel/Content/BackButton" to="." method="_close_panels"]

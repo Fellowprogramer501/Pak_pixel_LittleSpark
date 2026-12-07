@@ -1,0 +1,18 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://scripts/player/crate.gd" id="1_crate"]
+[ext_resource type="ShaderMaterial" path="res://resources/materials/mat_base.tres" id="3_mat_ba"]
+[ext_resource type="Texture2D" path="res://assets/environments/env_crate.png" id="4_env_cr"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(16, 16)
+
+[node name="Crate" type="CharacterBody2D"]
+script = ExtResource("1_crate")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_2")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+material = ExtResource("3_mat_ba")
+texture = ExtResource("4_env_cr")
