@@ -5,4 +5,4 @@ Have fun playing our game.
 Made by: Raed, Mibsam, Ibrahim, Hanzalah
 Team bombocat
 
-Game is uploaded on: https://netherporta09.itch.io/a-little-spark
+The game is uploaded on: https://netherporta09.itch.io/a-little-spark
